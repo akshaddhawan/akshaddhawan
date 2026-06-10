@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <samp>A Software Engineer, Full Stack Developer, Problem Solve, Competitive Programmer</samp>
+  <samp>A Software Engineer, Full Stack Developer, Problem Solver & Competitive Programmer</samp>
 </p>
 
 <br>
